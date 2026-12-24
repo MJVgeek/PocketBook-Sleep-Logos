@@ -15,7 +15,7 @@ To replace the default sleep screen on a PocketBook device, place this file in a
 
 # Sizes
 - 5,84” is for PocketBook Q (788 x 1576)
-- 6" is for PocketBook Verse and Verda family (1072 x 1448)
+- 6" is for PocketBook Verse Pro and Verda family (1072 x 1448)
 - 7,8" is for PocketBook InkPad family (1404 x 1872)
 
 # Extra Notes
